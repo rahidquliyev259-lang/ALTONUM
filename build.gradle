@@ -1,13 +1,7 @@
 buildscript {
-    repositories {
-        mavenCentral()
-        maven { url = "https://maven.minecraftforge.net/" }
-    }
-    dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
-    }
+    repositories { mavenCentral(); maven { url = "https://maven.minecraftforge.net/" } }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT' }
 }
-
 apply plugin: 'net.minecraftforge.gradle.forge'
 
 version = "1.0.0"
@@ -15,9 +9,18 @@ group = "com.altonum.client"
 archivesBaseName = "ALTONUM"
 
 sourceCompatibility = targetCompatibility = '1.8'
+compileJava.options.encoding = 'UTF-8'
 
 minecraft {
     version = "1.12.2-14.23.5.2860"
     runDir = "run"
     mappings = "stable_39"
+}
+
+jar {
+    manifest {
+        attributes 'Specification-Title': 'ALTONUM',
+                   'Specification-Vendor': 'ALTONUM',
+                   'Implementation-Version': project.version
+    }
 }

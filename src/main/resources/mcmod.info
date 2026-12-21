@@ -2,9 +2,15 @@
   {
     "modid": "altonum",
     "name": "ALTONUM",
-    "description": "ALTONUM Client",
-    "version": "1.0",
+    "description": "Lightweight client HUD and settings menu.",
+    "version": "1.0.0",
     "mcversion": "1.12.2",
-    "authorList": ["ALTONUM"]
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["ALTONUM"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
   }
 ]
